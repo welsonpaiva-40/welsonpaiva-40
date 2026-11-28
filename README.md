@@ -108,9 +108,9 @@ sobre_mim:
 
 <div align="center">
 
-> *"Tell the land of Israel, ‘Yahweh says: “Behold, I am against you, and will draw my sword out of its sheath, and will cut off from you the righteous and the wicked."*
+> *"A servant can’t be corrected by words. Though he understands, yet he will not respond."*
 >
-> — **Ezekiel 21:3**
+> — **Proverbs 29:19**
 
 </div>
 
