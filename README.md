@@ -108,9 +108,9 @@ sobre_mim:
 
 <div align="center">
 
-> *"A servant can’t be corrected by words. Though he understands, yet he will not respond."*
+> *"Moses diligently inquired about the goat of the sin offering, and, behold, it was burned: and he was angry with Eleazar and with Ithamar, the sons of Aaron who were left, saying,"*
 >
-> — **Proverbs 29:19**
+> — **Leviticus 10:16**
 
 </div>
 
