@@ -108,9 +108,9 @@ sobre_mim:
 
 <div align="center">
 
-> *"Moses diligently inquired about the goat of the sin offering, and, behold, it was burned: and he was angry with Eleazar and with Ithamar, the sons of Aaron who were left, saying,"*
+> *"They took the bull which was given them, and they dressed it, and called on the name of Baal from morning even until noon, saying, “Baal, hear us!” But there was no voice, and nobody answered. They leaped about the altar which was made."*
 >
-> — **Leviticus 10:16**
+> — **1 Kings 18:26**
 
 </div>
 
