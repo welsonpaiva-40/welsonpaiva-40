@@ -108,9 +108,9 @@ sobre_mim:
 
 <div align="center">
 
-> *"They took the bull which was given them, and they dressed it, and called on the name of Baal from morning even until noon, saying, “Baal, hear us!” But there was no voice, and nobody answered. They leaped about the altar which was made."*
+> *"Pharaoh sent, and, behold, there was not so much as one of the livestock of the Israelites dead. But the heart of Pharaoh was stubborn, and he didn’t let the people go."*
 >
-> — **1 Kings 18:26**
+> — **Exodus 9:7**
 
 </div>
 
