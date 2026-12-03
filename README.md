@@ -108,9 +108,9 @@ sobre_mim:
 
 <div align="center">
 
-> *"Pharaoh sent, and, behold, there was not so much as one of the livestock of the Israelites dead. But the heart of Pharaoh was stubborn, and he didn’t let the people go."*
+> *"then you shall turn it into money, and bind up the money in your hand, and shall go to the place which Yahweh your God shall choose."*
 >
-> — **Exodus 9:7**
+> — **Deuteronomy 14:25**
 
 </div>
 
