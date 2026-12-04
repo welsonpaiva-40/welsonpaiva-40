@@ -108,9 +108,9 @@ sobre_mim:
 
 <div align="center">
 
-> *"then you shall turn it into money, and bind up the money in your hand, and shall go to the place which Yahweh your God shall choose."*
+> *"Moses rose up with Joshua, his servant, and Moses went up onto God’s Mountain."*
 >
-> — **Deuteronomy 14:25**
+> — **Exodus 24:13**
 
 </div>
 
