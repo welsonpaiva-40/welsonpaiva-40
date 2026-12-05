@@ -108,9 +108,9 @@ sobre_mim:
 
 <div align="center">
 
-> *"Moses rose up with Joshua, his servant, and Moses went up onto God’s Mountain."*
+> *"He struck of the men of Beth Shemesh, because they had looked into Yahweh’s ark, he struck fifty thousand seventy of the men. Then the people mourned, because Yahweh had struck the people with a great slaughter."*
 >
-> — **Exodus 24:13**
+> — **1 Samuel 6:19**
 
 </div>
 
