@@ -108,9 +108,9 @@ sobre_mim:
 
 <div align="center">
 
-> *"He struck of the men of Beth Shemesh, because they had looked into Yahweh’s ark, he struck fifty thousand seventy of the men. Then the people mourned, because Yahweh had struck the people with a great slaughter."*
+> *"The king said to the woman, “Go to your house, and I will give a command concerning you.”"*
 >
-> — **1 Samuel 6:19**
+> — **2 Samuel 14:8**
 
 </div>
 
