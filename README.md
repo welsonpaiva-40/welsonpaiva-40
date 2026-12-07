@@ -108,9 +108,9 @@ sobre_mim:
 
 <div align="center">
 
-> *"The king said to the woman, “Go to your house, and I will give a command concerning you.”"*
+> *"He came to the disciples, and found them sleeping, and said to Peter, “What, couldn’t you watch with me for one hour?"*
 >
-> — **2 Samuel 14:8**
+> — **Matthew 26:40**
 
 </div>
 
