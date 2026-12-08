@@ -108,9 +108,9 @@ sobre_mim:
 
 <div align="center">
 
-> *"He came to the disciples, and found them sleeping, and said to Peter, “What, couldn’t you watch with me for one hour?"*
+> *"yes, they shall be afraid of heights, and terrors will be on the way; and the almond tree shall blossom, and the grasshopper shall be a burden, and desire shall fail; because man goes to his everlasting home, and the mourners go about the streets:"*
 >
-> — **Matthew 26:40**
+> — **Ecclesiastes 12:5**
 
 </div>
 
