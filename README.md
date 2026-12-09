@@ -108,9 +108,9 @@ sobre_mim:
 
 <div align="center">
 
-> *"yes, they shall be afraid of heights, and terrors will be on the way; and the almond tree shall blossom, and the grasshopper shall be a burden, and desire shall fail; because man goes to his everlasting home, and the mourners go about the streets:"*
+> *"In his teaching he said to them, “Beware of the scribes, who like to walk in long robes, and to get greetings in the marketplaces,"*
 >
-> — **Ecclesiastes 12:5**
+> — **Mark 12:38**
 
 </div>
 
