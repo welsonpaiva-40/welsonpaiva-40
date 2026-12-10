@@ -108,9 +108,9 @@ sobre_mim:
 
 <div align="center">
 
-> *"In his teaching he said to them, “Beware of the scribes, who like to walk in long robes, and to get greetings in the marketplaces,"*
+> *"“Assemble yourselves, all of you, and hear; who among them has declared these things? He whom Yahweh loves will do what he likes to Babylon, and his arm will be against the Chaldeans."*
 >
-> — **Mark 12:38**
+> — **Isaiah 48:14**
 
 </div>
 
