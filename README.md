@@ -108,9 +108,9 @@ sobre_mim:
 
 <div align="center">
 
-> *"“Assemble yourselves, all of you, and hear; who among them has declared these things? He whom Yahweh loves will do what he likes to Babylon, and his arm will be against the Chaldeans."*
+> *"Yahweh’s word came again to me, saying,"*
 >
-> — **Isaiah 48:14**
+> — **Ezekiel 23:1**
 
 </div>
 
