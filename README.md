@@ -108,9 +108,9 @@ sobre_mim:
 
 <div align="center">
 
-> *"Yahweh’s word came again to me, saying,"*
+> *"If we are faithless, he remains faithful. For he can’t deny himself.”"*
 >
-> — **Ezekiel 23:1**
+> — **2 Timothy 2:13**
 
 </div>
 
