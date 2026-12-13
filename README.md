@@ -108,9 +108,9 @@ sobre_mim:
 
 <div align="center">
 
-> *"If we are faithless, he remains faithful. For he can’t deny himself.”"*
+> *"He sent letters to all the Jews, to the hundred twenty-seven provinces of the kingdom of Ahasuerus, with words of peace and truth,"*
 >
-> — **2 Timothy 2:13**
+> — **Esther 9:30**
 
 </div>
 
