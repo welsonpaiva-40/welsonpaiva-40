@@ -108,9 +108,9 @@ sobre_mim:
 
 <div align="center">
 
-> *"He sent letters to all the Jews, to the hundred twenty-seven provinces of the kingdom of Ahasuerus, with words of peace and truth,"*
+> *"Violence shall no more be heard in your land, nor desolation or destruction within your borders; but you will call your walls Salvation, and your gates Praise."*
 >
-> — **Esther 9:30**
+> — **Isaiah 60:18**
 
 </div>
 
