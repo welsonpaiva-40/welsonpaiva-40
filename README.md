@@ -108,9 +108,9 @@ sobre_mim:
 
 <div align="center">
 
-> *"Violence shall no more be heard in your land, nor desolation or destruction within your borders; but you will call your walls Salvation, and your gates Praise."*
+> *"the pillars of the court around it, their sockets, their pins, and their cords."*
 >
-> — **Isaiah 60:18**
+> — **Numbers 3:37**
 
 </div>
 
