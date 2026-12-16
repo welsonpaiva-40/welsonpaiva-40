@@ -108,9 +108,9 @@ sobre_mim:
 
 <div align="center">
 
-> *"the pillars of the court around it, their sockets, their pins, and their cords."*
+> *"One who works his land will have an abundance of food; but one who chases fantasies will have his fill of poverty."*
 >
-> — **Numbers 3:37**
+> — **Proverbs 28:19**
 
 </div>
 
