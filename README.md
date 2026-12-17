@@ -108,9 +108,9 @@ sobre_mim:
 
 <div align="center">
 
-> *"One who works his land will have an abundance of food; but one who chases fantasies will have his fill of poverty."*
+> *"These also are proverbs of Solomon, which the men of Hezekiah king of Judah copied out."*
 >
-> — **Proverbs 28:19**
+> — **Proverbs 25:1**
 
 </div>
 
