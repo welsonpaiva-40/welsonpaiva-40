@@ -108,9 +108,9 @@ sobre_mim:
 
 <div align="center">
 
-> *"These also are proverbs of Solomon, which the men of Hezekiah king of Judah copied out."*
+> *"For the law of the Spirit of life in Christ Jesus made me free from the law of sin and of death."*
 >
-> — **Proverbs 25:1**
+> — **Romans 8:2**
 
 </div>
 
