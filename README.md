@@ -108,9 +108,9 @@ sobre_mim:
 
 <div align="center">
 
-> *"For the law of the Spirit of life in Christ Jesus made me free from the law of sin and of death."*
+> *"He lifted up his eyes, and saw the wayfaring man in the street of the city; and the old man said, “Where are you going? Where did you come from?”"*
 >
-> — **Romans 8:2**
+> — **Judges 19:17**
 
 </div>
 
