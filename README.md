@@ -108,9 +108,9 @@ sobre_mim:
 
 <div align="center">
 
-> *"He lifted up his eyes, and saw the wayfaring man in the street of the city; and the old man said, “Where are you going? Where did you come from?”"*
+> *"Only Yahweh had a delight in your fathers to love them, and he chose their offspring after them, even you above all peoples, as it is today."*
 >
-> — **Judges 19:17**
+> — **Deuteronomy 10:15**
 
 </div>
 
