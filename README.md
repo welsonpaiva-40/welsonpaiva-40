@@ -108,9 +108,9 @@ sobre_mim:
 
 <div align="center">
 
-> *"Only Yahweh had a delight in your fathers to love them, and he chose their offspring after them, even you above all peoples, as it is today."*
+> *"Let your beauty be not just the outward adorning of braiding the hair, and of wearing jewels of gold, or of putting on fine clothing;"*
 >
-> — **Deuteronomy 10:15**
+> — **1 Peter 3:3**
 
 </div>
 
