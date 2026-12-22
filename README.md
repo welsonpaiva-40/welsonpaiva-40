@@ -108,9 +108,9 @@ sobre_mim:
 
 <div align="center">
 
-> *"Let your beauty be not just the outward adorning of braiding the hair, and of wearing jewels of gold, or of putting on fine clothing;"*
+> *"then hear in heaven, your dwelling place, and forgive, and act, and give to every man according to all his ways, whose heart you know (for you, even you only, know the hearts of all the children of men);"*
 >
-> — **1 Peter 3:3**
+> — **1 Kings 8:39**
 
 </div>
 
