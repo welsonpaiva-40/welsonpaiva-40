@@ -108,9 +108,9 @@ sobre_mim:
 
 <div align="center">
 
-> *"then hear in heaven, your dwelling place, and forgive, and act, and give to every man according to all his ways, whose heart you know (for you, even you only, know the hearts of all the children of men);"*
+> *"He makes me lie down in green pastures. He leads me beside still waters."*
 >
-> — **1 Kings 8:39**
+> — **Psalms 23:2**
 
 </div>
 
