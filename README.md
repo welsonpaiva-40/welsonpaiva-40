@@ -108,9 +108,9 @@ sobre_mim:
 
 <div align="center">
 
-> *"He makes me lie down in green pastures. He leads me beside still waters."*
+> *"You are wearied in the multitude of your counsels. Now let the astrologers, the stargazers, and the monthly prognosticators, stand up and save you from the things that will come on you."*
 >
-> — **Psalms 23:2**
+> — **Isaiah 47:13**
 
 </div>
 
