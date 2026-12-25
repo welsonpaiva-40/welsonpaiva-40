@@ -108,9 +108,9 @@ sobre_mim:
 
 <div align="center">
 
-> *"You are wearied in the multitude of your counsels. Now let the astrologers, the stargazers, and the monthly prognosticators, stand up and save you from the things that will come on you."*
+> *"For thus says the Lord Yahweh: “Because you have clapped your hands, stamped with the feet, and rejoiced with all the contempt of your soul against the land of Israel;"*
 >
-> — **Isaiah 47:13**
+> — **Ezekiel 25:6**
 
 </div>
 
