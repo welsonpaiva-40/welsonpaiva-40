@@ -108,9 +108,9 @@ sobre_mim:
 
 <div align="center">
 
-> *"For thus says the Lord Yahweh: “Because you have clapped your hands, stamped with the feet, and rejoiced with all the contempt of your soul against the land of Israel;"*
+> *"Hide them in the dust together. Bind their faces in the hidden place."*
 >
-> — **Ezekiel 25:6**
+> — **Job 40:13**
 
 </div>
 
