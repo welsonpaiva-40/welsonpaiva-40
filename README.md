@@ -108,9 +108,9 @@ sobre_mim:
 
 <div align="center">
 
-> *"Hide them in the dust together. Bind their faces in the hidden place."*
+> *"Then the King will tell those on his right hand, ‘Come, blessed of my Father, inherit the Kingdom prepared for you from the foundation of the world;"*
 >
-> — **Job 40:13**
+> — **Matthew 25:34**
 
 </div>
 
