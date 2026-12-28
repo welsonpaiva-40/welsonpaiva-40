@@ -108,9 +108,9 @@ sobre_mim:
 
 <div align="center">
 
-> *"Then the King will tell those on his right hand, ‘Come, blessed of my Father, inherit the Kingdom prepared for you from the foundation of the world;"*
+> *"Now before this, Eliashib the priest, who was appointed over the rooms of the house of our God, being allied to Tobiah,"*
 >
-> — **Matthew 25:34**
+> — **Nehemiah 13:4**
 
 </div>
 
