@@ -108,9 +108,9 @@ sobre_mim:
 
 <div align="center">
 
-> *"Now before this, Eliashib the priest, who was appointed over the rooms of the house of our God, being allied to Tobiah,"*
+> *"They answered him, “He was a hairy man, and wearing a leather belt around his waist.” He said, “It’s Elijah the Tishbite.”"*
 >
-> — **Nehemiah 13:4**
+> — **2 Kings 1:8**
 
 </div>
 
