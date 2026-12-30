@@ -108,9 +108,9 @@ sobre_mim:
 
 <div align="center">
 
-> *"They answered him, “He was a hairy man, and wearing a leather belt around his waist.” He said, “It’s Elijah the Tishbite.”"*
+> *"He took the people, and divided them into three companies, and laid wait in the field; and he looked, and behold, the people came out of the city. So, he rose up against them, and struck them."*
 >
-> — **2 Kings 1:8**
+> — **Judges 9:43**
 
 </div>
 
