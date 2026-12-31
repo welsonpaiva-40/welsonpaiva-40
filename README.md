@@ -108,9 +108,9 @@ sobre_mim:
 
 <div align="center">
 
-> *"He took the people, and divided them into three companies, and laid wait in the field; and he looked, and behold, the people came out of the city. So, he rose up against them, and struck them."*
+> *"for he is a servant of God to you for good. But if you do that which is evil, be afraid, for he doesn’t bear the sword in vain; for he is a servant of God, an avenger for wrath to him who does evil."*
 >
-> — **Judges 9:43**
+> — **Romans 13:4**
 
 </div>
 
