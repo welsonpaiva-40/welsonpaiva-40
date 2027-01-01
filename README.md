@@ -108,9 +108,9 @@ sobre_mim:
 
 <div align="center">
 
-> *"for he is a servant of God to you for good. But if you do that which is evil, be afraid, for he doesn’t bear the sword in vain; for he is a servant of God, an avenger for wrath to him who does evil."*
+> *"They said to him, “Thus says Hezekiah, ‘Today is a day of trouble, and of rebuke, and of rejection; for the children have come to the birth, and there is no strength to give birth."*
 >
-> — **Romans 13:4**
+> — **Isaiah 37:3**
 
 </div>
 
